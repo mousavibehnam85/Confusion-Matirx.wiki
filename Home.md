@@ -1,7 +1,6 @@
 Welcome to the Confusion-Matirx wiki!
 
-
-    ####Machine Learning Model
+# Machine Learning Model and getting the confusion matrix
     #
     import numpy as np 
     from sklearn.datasets import make_classification
